@@ -3,72 +3,168 @@
     "publicar_em": "2026-12-21T19:00:00-03:00",
     "arquivo": "prisao-flagrante-proximos-passos.html",
     "titulo": "Prisão em flagrante: quais são os próximos passos?",
-    "descricao": "A prisão e o local onde a pessoa se encontra devem ser comunicados imediatamente ao juiz competente e à família ou à pessoa indicada por ela."
+    "descricao": "A prisão e o local onde a pessoa se encontra devem ser comunicados imediatamente ao juiz competente e à família ou à pessoa indicada por ela.",
+    "area": "Criminal"
   },
   {
-    "publicar_em": "2026-12-23T19:00:00-03:00",
-    "arquivo": "audiencia-custodia-finalidade.html",
-    "titulo": "Audiência de custódia: qual é a finalidade?",
-    "descricao": "A audiência serve para apresentar a pessoa presa ao juiz e controlar a legalidade e a necessidade da prisão."
+    "arquivo": "divorcio-consensual-cartorio.html",
+    "titulo": "Divórcio consensual: quando pode ser feito em cartório?",
+    "descricao": "O divórcio consensual pode ser formalizado por escritura pública quando há acordo entre os cônjuges.",
+    "area": "Família",
+    "publicar_em": "2026-12-23T19:00:00-03:00"
   },
   {
     "publicar_em": "2026-12-26T10:00:00-03:00",
-    "arquivo": "audiencia-custodia-decisoes.html",
-    "titulo": "Audiência de custódia: três decisões possíveis",
-    "descricao": "Se a prisão for ilegal, o juiz deve relaxá-la."
+    "arquivo": "audiencia-custodia-finalidade.html",
+    "titulo": "Audiência de custódia: qual é a finalidade?",
+    "descricao": "A audiência serve para apresentar a pessoa presa ao juiz e controlar a legalidade e a necessidade da prisão.",
+    "area": "Criminal"
   },
   {
-    "publicar_em": "2026-12-28T19:00:00-03:00",
-    "arquivo": "direito-ao-silencio.html",
-    "titulo": "Direito ao silêncio: o que significa?",
-    "descricao": "A pessoa presa tem o direito de permanecer em silêncio e de ser assistida por advogado."
+    "arquivo": "divorcio-litigioso-sem-acordo.html",
+    "titulo": "Divórcio litigioso: o que acontece quando não há acordo?",
+    "descricao": "A falta de acordo não impede o divórcio, mas as questões controvertidas serão decididas pelo Judiciário.",
+    "area": "Família",
+    "publicar_em": "2026-12-28T19:00:00-03:00"
   },
   {
     "publicar_em": "2026-12-30T19:00:00-03:00",
-    "arquivo": "comunicacao-prisao-familia.html",
-    "titulo": "A família deve ser comunicada da prisão?",
-    "descricao": "A prisão e o local onde a pessoa se encontra devem ser comunicados imediatamente ao juiz competente e à família ou à pessoa por ela indicada."
+    "arquivo": "audiencia-custodia-decisoes.html",
+    "titulo": "Audiência de custódia: três decisões possíveis",
+    "descricao": "Se a prisão for ilegal, o juiz deve relaxá-la.",
+    "area": "Criminal"
   },
   {
-    "publicar_em": "2027-01-02T10:00:00-03:00",
-    "arquivo": "flagrante-preventiva-temporaria.html",
-    "titulo": "Flagrante, preventiva e temporária não são a mesma coisa",
-    "descricao": "Decorre das hipóteses previstas em lei relacionadas à prática da infração ou às circunstâncias imediatamente posteriores a ela."
+    "arquivo": "comunhao-parcial-partilha.html",
+    "titulo": "Comunhão parcial de bens: o que entra na partilha?",
+    "descricao": "Na comunhão parcial, em regra comunicam-se os bens adquiridos onerosamente durante o casamento.",
+    "area": "Família",
+    "publicar_em": "2027-01-02T10:00:00-03:00"
   },
   {
     "publicar_em": "2027-01-04T19:00:00-03:00",
-    "arquivo": "fianca-quando-cabivel.html",
-    "titulo": "Fiança: quando ela é cabível?",
-    "descricao": "Fiança é medida prevista em lei, com hipóteses, limites e critérios próprios. Nem toda prisão a admite."
+    "arquivo": "direito-ao-silencio.html",
+    "titulo": "Direito ao silêncio: o que significa?",
+    "descricao": "A pessoa presa tem o direito de permanecer em silêncio e de ser assistida por advogado.",
+    "area": "Criminal"
   },
   {
-    "publicar_em": "2027-01-06T19:00:00-03:00",
-    "arquivo": "intimacao-para-depor-cuidados.html",
-    "titulo": "Recebeu intimação para depor?",
-    "descricao": "Confira órgão, data, horário, local e a qualidade em que você foi chamado."
+    "arquivo": "uniao-estavel-reconhecimento-dissolucao.html",
+    "titulo": "União estável: como reconhecer e dissolver?",
+    "descricao": "A união estável exige convivência pública, contínua e duradoura, com objetivo de constituição de família.",
+    "area": "Família",
+    "publicar_em": "2027-01-06T19:00:00-03:00"
   },
   {
     "publicar_em": "2027-01-08T19:00:00-03:00",
-    "arquivo": "inquerito-policial-nao-e-condenacao.html",
-    "titulo": "Inquérito policial não é condenação",
-    "descricao": "No inquérito, podem ser colhidos depoimentos, documentos e outros elementos informativos."
+    "arquivo": "comunicacao-prisao-familia.html",
+    "titulo": "A família deve ser comunicada da prisão?",
+    "descricao": "A prisão e o local onde a pessoa se encontra devem ser comunicados imediatamente ao juiz competente e à família ou à pessoa por ela indicada.",
+    "area": "Criminal"
   },
   {
-    "publicar_em": "2027-01-11T19:00:00-03:00",
-    "arquivo": "medidas-cautelares-diversas-prisao.html",
-    "titulo": "Medidas cautelares diversas da prisão",
-    "descricao": "Comparecimento periódico em juízo e proibição de acesso ou frequência a determinados lugares."
+    "arquivo": "guarda-compartilhada-tempo.html",
+    "titulo": "Guarda compartilhada não significa metade do tempo com cada um",
+    "descricao": "Guarda compartilhada é a responsabilização conjunta pelas decisões importantes da vida dos filhos.",
+    "area": "Família",
+    "publicar_em": "2027-01-11T19:00:00-03:00"
   },
   {
     "publicar_em": "2027-01-13T19:00:00-03:00",
-    "arquivo": "prisao-alimentos-prisao-criminal.html",
-    "titulo": "Prisão por alimentos e prisão criminal são diferentes",
-    "descricao": "Está relacionada ao descumprimento de obrigação alimentar nas hipóteses previstas em lei e possui finalidade coercitiva."
+    "arquivo": "flagrante-preventiva-temporaria.html",
+    "titulo": "Flagrante, preventiva e temporária não são a mesma coisa",
+    "descricao": "Decorre das hipóteses previstas em lei relacionadas à prática da infração ou às circunstâncias imediatamente posteriores a ela.",
+    "area": "Criminal"
   },
   {
-    "publicar_em": "2027-01-15T19:00:00-03:00",
+    "arquivo": "descumprimento-convivencia-filhos.html",
+    "titulo": "Descumprimento da convivência: o que pode ser feito?",
+    "descricao": "A convivência deve seguir o acordo homologado ou a decisão judicial vigente.",
+    "area": "Família",
+    "publicar_em": "2027-01-15T19:00:00-03:00"
+  },
+  {
+    "publicar_em": "2027-01-18T19:00:00-03:00",
+    "arquivo": "fianca-quando-cabivel.html",
+    "titulo": "Fiança: quando ela é cabível?",
+    "descricao": "Fiança é medida prevista em lei, com hipóteses, limites e critérios próprios. Nem toda prisão a admite.",
+    "area": "Criminal"
+  },
+  {
+    "arquivo": "pensao-alimenticia-valor.html",
+    "titulo": "Pensão alimentícia: como o valor é definido?",
+    "descricao": "Não existe percentual único e automático aplicável a todos os casos.",
+    "area": "Família",
+    "publicar_em": "2027-01-20T19:00:00-03:00"
+  },
+  {
+    "publicar_em": "2027-01-22T19:00:00-03:00",
+    "arquivo": "intimacao-para-depor-cuidados.html",
+    "titulo": "Recebeu intimação para depor?",
+    "descricao": "Confira órgão, data, horário, local e a qualidade em que você foi chamado.",
+    "area": "Criminal"
+  },
+  {
+    "arquivo": "revisao-pensao-alimenticia.html",
+    "titulo": "Revisão de alimentos: quando o valor pode mudar?",
+    "descricao": "A pensão pode ser revista quando muda a situação financeira de quem paga ou de quem recebe.",
+    "area": "Família",
+    "publicar_em": "2027-01-25T19:00:00-03:00"
+  },
+  {
+    "publicar_em": "2027-01-27T19:00:00-03:00",
+    "arquivo": "inquerito-policial-nao-e-condenacao.html",
+    "titulo": "Inquérito policial não é condenação",
+    "descricao": "No inquérito, podem ser colhidos depoimentos, documentos e outros elementos informativos.",
+    "area": "Criminal"
+  },
+  {
+    "arquivo": "pensao-atrasada-prisao-penhora.html",
+    "titulo": "Pensão atrasada: prisão ou penhora?",
+    "descricao": "O credor pode escolher o rito de execução adequado ao caso.",
+    "area": "Família",
+    "publicar_em": "2027-01-29T19:00:00-03:00"
+  },
+  {
+    "publicar_em": "2027-02-01T19:00:00-03:00",
+    "arquivo": "medidas-cautelares-diversas-prisao.html",
+    "titulo": "Medidas cautelares diversas da prisão",
+    "descricao": "Comparecimento periódico em juízo e proibição de acesso ou frequência a determinados lugares.",
+    "area": "Criminal"
+  },
+  {
+    "arquivo": "alienacao-parental-sinais.html",
+    "titulo": "Alienação parental: sinais e cuidados",
+    "descricao": "Alienação parental envolve interferência na formação psicológica da criança para prejudicar o vínculo com um genitor.",
+    "area": "Família",
+    "publicar_em": "2027-02-03T19:00:00-03:00"
+  },
+  {
+    "publicar_em": "2027-02-05T19:00:00-03:00",
+    "arquivo": "prisao-alimentos-prisao-criminal.html",
+    "titulo": "Prisão por alimentos e prisão criminal são diferentes",
+    "descricao": "Está relacionada ao descumprimento de obrigação alimentar nas hipóteses previstas em lei e possui finalidade coercitiva.",
+    "area": "Criminal"
+  },
+  {
+    "arquivo": "medidas-protetivas-urgencia.html",
+    "titulo": "Medidas protetivas de urgência: proteção não depende de ação penal",
+    "descricao": "Medidas protetivas podem ser concedidas a partir do depoimento da ofendida ou de suas alegações escritas.",
+    "area": "Família",
+    "publicar_em": "2027-02-08T19:00:00-03:00"
+  },
+  {
+    "publicar_em": "2027-02-10T19:00:00-03:00",
     "arquivo": "urgencia-criminal-documentos-familia.html",
     "titulo": "Urgência criminal: o que a família deve separar?",
-    "descricao": "Nome completo da pessoa presa, data de nascimento e documento de identificação, se disponível."
+    "descricao": "Nome completo da pessoa presa, data de nascimento e documento de identificação, se disponível.",
+    "area": "Criminal"
+  },
+  {
+    "arquivo": "documentos-divorcio-guarda-alimentos.html",
+    "titulo": "Checklist de documentos para divórcio, guarda e alimentos",
+    "descricao": "Documentos pessoais e certidão de casamento ou prova da união estável.",
+    "area": "Família",
+    "publicar_em": "2027-02-12T19:00:00-03:00"
   }
 ]
